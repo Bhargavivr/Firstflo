@@ -1,0 +1,199 @@
+.adults-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 50%, #90caf9 100%);
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.adults-dashboard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 20%, rgba(33, 150, 243, 0.07) 0%, transparent 25%),
+    radial-gradient(circle at 80% 30%, rgba(25, 118, 210, 0.05) 0%, transparent 30%),
+    radial-gradient(circle at 50% 60%, rgba(13, 71, 161, 0.03) 0%, transparent 35%);
+  z-index: 0;
+  animation: subtleShift 25s ease-in-out infinite;
+}
+
+.adults-dashboard h1 {
+  color: #1565c0;
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.06);
+  position: relative;
+  z-index: 1;
+  animation: fadeInScale 0.8s ease-out;
+}
+
+.adults-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  position: relative;
+  z-index: 1;
+  animation: fadeInUp 0.9s ease-out;
+  padding: 20px;
+}
+
+/* Professional card design */
+.adults-card {
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 
+    0 4px 6px rgba(0, 0, 0, 0.02),
+    0 10px 20px rgba(33, 150, 243, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(33, 150, 243, 0.1);
+}
+
+.adults-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 6px 8px rgba(0, 0, 0, 0.03),
+    0 15px 25px rgba(33, 150, 243, 0.15);
+  border-color: rgba(33, 150, 243, 0.2);
+}
+
+/* Subtle pattern overlay */
+.adults-dashboard::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background: 
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0L0 30M30 0L60 30M30 60L0 30M30 60L60 30' stroke='%232196f3' stroke-width='0.2' fill='none' fill-opacity='0.03'/%3E%3C/svg%3E") repeat;
+  opacity: 0.02;
+  z-index: 0;
+}
+
+/* Refined animations */
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes subtleShift {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 50% 25%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+@media (min-width: 768px) {
+  .adults-content {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .adults-dashboard h1 {
+    font-size: 2.8rem;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .adults-dashboard,
+  .adults-dashboard::before,
+  .adults-dashboard h1,
+  .adults-content,
+  .adults-card {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .adults-dashboard {
+    background: linear-gradient(135deg, #0d47a1 0%, #1565c0 50%, #1976d2 100%);
+  }
+  
+  .adults-dashboard h1 {
+    color: #90caf9;
+  }
+  
+  .adults-card {
+    background: rgba(13, 71, 161, 0.95);
+    border-color: rgba(144, 202, 249, 0.2);
+    color: #e3f2fd;
+  }
+  
+  .adults-card:hover {
+    border-color: rgba(144, 202, 249, 0.3);
+  }
+}
+
+.info-section {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(33, 150, 243, 0.1);
+}
+
+.info-section h2 {
+  color: #1565c0;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.info-section p {
+  color: #37474f;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.info-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-section li {
+  color: #455a64;
+  padding: 10px 0;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+}
+
+.info-section li:before {
+  content: "•";
+  color: #2196f3;
+  font-weight: bold;
+  margin-right: 10px;
+  font-size: 1.5rem;
+} 

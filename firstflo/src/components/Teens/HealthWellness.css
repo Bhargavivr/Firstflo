@@ -1,0 +1,126 @@
+.teens-health-wellness {
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(255, 193, 7, 0.2);
+  border: 1px solid rgba(255, 193, 7, 0.25);
+  margin: 20px 0;
+}
+
+.teens-health-wellness h2 {
+  color: #f57f17;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.2rem;
+  font-weight: bold;
+}
+
+.wellness-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  padding: 15px;
+}
+
+.wellness-category {
+  background: #fff9c4;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(255, 193, 7, 0.15);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 193, 7, 0.2);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.wellness-category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.25);
+  border-color: rgba(255, 193, 7, 0.4);
+}
+
+.wellness-category h3 {
+  color: #f57f17;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  text-align: center;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.wellness-category h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 2px;
+  background: #f57f17;
+  opacity: 0.5;
+}
+
+.wellness-category ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.wellness-category li {
+  background: white;
+  margin: 12px 0;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 1rem;
+  color: #666;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  line-height: 1.4;
+  position: relative;
+  padding-left: 25px;
+}
+
+.wellness-category li::before {
+  content: '•';
+  color: #f57f17;
+  position: absolute;
+  left: 10px;
+  font-size: 1.2em;
+}
+
+.wellness-category li:hover {
+  background: #f57f17;
+  color: white;
+  transform: translateX(5px);
+}
+
+.wellness-category li:hover::before {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .wellness-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 10px;
+  }
+  
+  .teens-health-wellness h2 {
+    font-size: 1.8rem;
+  }
+  
+  .wellness-category h3 {
+    font-size: 1.3rem;
+  }
+  
+  .wellness-category {
+    padding: 20px;
+  }
+  
+  .wellness-category li {
+    padding: 12px 12px 12px 25px;
+    margin: 10px 0;
+  }
+} 
